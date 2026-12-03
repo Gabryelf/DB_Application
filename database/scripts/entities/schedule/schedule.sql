@@ -7,12 +7,17 @@ CREATE TABLE schedule (
     start_time TIME NOT NULL,
     end_time TIME NOT NULL,
 
-    FOREIGN KEY (lesson_id) REFERENCES lessons(id)
-        ON UPDATE CASCADE ON DELETE RESTRICT,
-    FOREIGN KEY (classroom_id) REFERENCES classrooms(id)
-        ON UPDATE CASCADE ON DELETE RESTRICT,
+    FOREIGN KEY (lesson_id)
+        REFERENCES lessons(id)
+        ON UPDATE CASCADE,
+
+    FOREIGN KEY (classroom_id)
+        REFERENCES classrooms(id)
+        ON UPDATE CASCADE,
+
     CHECK (weekday BETWEEN 1 AND 7),
     CHECK (end_time > start_time),
+
     UNIQUE (classroom_id, weekday, start_time)
 
 ) ENGINE=InnoDB
