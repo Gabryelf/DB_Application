@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="curricula-schema" name="ER-диаграмма">
+    <mxGraphModel dx="1200" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="ER-диаграмма: curricula" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=30;fontStyle=1;fontColor=#172b42;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="20" width="1100" height="45" />
+        </mxCell>
+        <mxCell id="sub" value="Спринт 1 · Задание 2 | MySQL 8+ | Цифровая Академия" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=0;fontColor=#172b42;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="70" width="1110" height="30" />
+        </mxCell>
+        <mxCell id="legend" value="Стрелки FK: зависимая таблица → родительская таблица (N:1)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=0;fontColor=#172b42;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="105" width="1110" height="30" />
+        </mxCell>
+        <mxCell id="specialties" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8497aa;arcSize=5;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="165" width="245" height="95" />
+        </mxCell>
+        <mxCell id="specialties-header" value="specialties" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e7edf5;strokeColor=none;fontSize=20;fontStyle=1;align=left;spacingLeft=10;" vertex="1" parent="specialties">
+          <mxGeometry as="geometry" x="2" y="2" width="241" height="34" />
+        </mxCell>
+        <mxCell id="specialties-f0" value="PK  id" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="specialties">
+          <mxGeometry as="geometry" x="10" y="39" width="225" height="23" />
+        </mxCell>
+        <mxCell id="courses" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8497aa;arcSize=5;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="475" y="165" width="245" height="120" />
+        </mxCell>
+        <mxCell id="courses-header" value="courses" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e7edf5;strokeColor=none;fontSize=20;fontStyle=1;align=left;spacingLeft=10;" vertex="1" parent="courses">
+          <mxGeometry as="geometry" x="2" y="2" width="241" height="34" />
+        </mxCell>
+        <mxCell id="courses-f0" value="PK  id" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="courses">
+          <mxGeometry as="geometry" x="10" y="39" width="225" height="23" />
+        </mxCell>
+        <mxCell id="courses-f1" value="FK  specialty_id *" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="courses">
+          <mxGeometry as="geometry" x="10" y="62" width="225" height="23" />
+        </mxCell>
+        <mxCell id="subjects" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8497aa;arcSize=5;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="165" width="250" height="165" />
+        </mxCell>
+        <mxCell id="subjects-header" value="subjects" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e7edf5;strokeColor=none;fontSize=20;fontStyle=1;align=left;spacingLeft=10;" vertex="1" parent="subjects">
+          <mxGeometry as="geometry" x="2" y="2" width="246" height="34" />
+        </mxCell>
+        <mxCell id="subjects-f0" value="PK  id" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="subjects">
+          <mxGeometry as="geometry" x="10" y="39" width="230" height="23" />
+        </mxCell>
+        <mxCell id="subjects-f1" value="FK  course_id" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="subjects">
+          <mxGeometry as="geometry" x="10" y="62" width="230" height="23" />
+        </mxCell>
+        <mxCell id="subjects-f2" value="title" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="subjects">
+          <mxGeometry as="geometry" x="10" y="85" width="230" height="23" />
+        </mxCell>
+        <mxCell id="subjects-f3" value="hours" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="subjects">
+          <mxGeometry as="geometry" x="10" y="108" width="230" height="23" />
+        </mxCell>
+        <mxCell id="curricula" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#8497aa;arcSize=5;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="455" y="410" width="285" height="195" />
+        </mxCell>
+        <mxCell id="curricula-header" value="curricula" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dceee0;strokeColor=none;fontSize=20;fontStyle=1;align=left;spacingLeft=10;" vertex="1" parent="curricula">
+          <mxGeometry as="geometry" x="2" y="2" width="281" height="34" />
+        </mxCell>
+        <mxCell id="curricula-f0" value="PK  id" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="curricula">
+          <mxGeometry as="geometry" x="10" y="39" width="265" height="23" />
+        </mxCell>
+        <mxCell id="curricula-f1" value="FK  course_id" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="curricula">
+          <mxGeometry as="geometry" x="10" y="62" width="265" height="23" />
+        </mxCell>
+        <mxCell id="curricula-f2" value="FK  subject_id" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="curricula">
+          <mxGeometry as="geometry" x="10" y="85" width="265" height="23" />
+        </mxCell>
+        <mxCell id="curricula-f3" value="semester" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="curricula">
+          <mxGeometry as="geometry" x="10" y="108" width="265" height="23" />
+        </mxCell>
+        <mxCell id="curricula-f4" value="hours" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;whiteSpace=wrap;" vertex="1" parent="curricula">
+          <mxGeometry as="geometry" x="10" y="131" width="265" height="23" />
+        </mxCell>
+        <mxCell id="curricula-f5" value="UNIQUE (course_id, subject_id, semester)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;whiteSpace=wrap;" vertex="1" parent="curricula">
+          <mxGeometry as="geometry" x="10" y="154" width="265" height="23" />
+        </mxCell>
+        <mxCell id="fk1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#344c67;exitX=0;exitY=0.4167;entryX=1;entryY=0.5263;" edge="1" parent="1" source="courses" target="specialties">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fk1-label" value="specialty_id * · N:1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1;fontColor=#172b42;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="270" y="182" width="220" height="26" />
+        </mxCell>
+        <mxCell id="fk2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#344c67;exitX=0;exitY=0.4545;entryX=1;entryY=0.625;" edge="1" parent="1" source="subjects" target="courses">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fk2-label" value="course_id · N:1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1;fontColor=#172b42;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="705" y="207" width="220" height="26" />
+        </mxCell>
+        <mxCell id="fk3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#344c67;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="curricula" target="courses">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fk3-label" value="course_id · N:1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1;fontColor=#172b42;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="575" y="336" width="220" height="26" />
+        </mxCell>
+        <mxCell id="fk4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#344c67;exitX=1;exitY=0.3282;entryX=0.5;entryY=1;" edge="1" parent="1" source="curricula" target="subjects">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1035" y="474" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk4-label" value="subject_id · N:1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1;fontColor=#172b42;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="777" y="441" width="220" height="26" />
+        </mxCell>
+        <mxCell id="note" value="* courses.specialty_id — по README; SQL courses не удалось открыть. Входящие FK в curricula по Wiki отсутствуют." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=0;fontColor=#172b42;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="610" width="1120" height="32" />
+        </mxCell>
+        <mxCell id="order-title" value="Порядок создания таблиц (от родительских к зависимым)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=1;fontColor=#172b42;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="668" width="1120" height="33" />
+        </mxCell>
+        <mxCell id="order0" value="1. specialties" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fontSize=17;fontStyle=1;strokeColor=#8497aa;fillColor=#edf2f7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="730" width="220" height="58" />
+        </mxCell>
+        <mxCell id="order1" value="2. courses" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fontSize=17;fontStyle=1;strokeColor=#8497aa;fillColor=#edf2f7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="340" y="730" width="220" height="58" />
+        </mxCell>
+        <mxCell id="orderedge1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#344c67;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="order0" target="order1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="order2" value="3. subjects" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fontSize=17;fontStyle=1;strokeColor=#8497aa;fillColor=#edf2f7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="640" y="730" width="220" height="58" />
+        </mxCell>
+        <mxCell id="orderedge2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#344c67;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="order1" target="order2">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="order3" value="4. curricula" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fontSize=17;fontStyle=1;strokeColor=#8497aa;fillColor=#dceee0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="940" y="730" width="220" height="58" />
+        </mxCell>
+        <mxCell id="orderedge3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#344c67;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="order2" target="order3">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
