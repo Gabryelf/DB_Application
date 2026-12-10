@@ -1,6 +1,6 @@
 create table student_parents(
   id int not null auto_increment primary key,
-  student_id int not null unique,
+  student_id int not null,
   parent_id int not null unique,
   relation ENUM('mother','father','guardian'),
   
